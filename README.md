@@ -8,26 +8,18 @@
   <a href="mailto:linqi.xiao@utdallas.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
+<div align="center">
+
 ```python
 class LinqiXiao:
-    def __init__(self):
-        self.role = "PhD Student @ UT Dallas"
-        self.advisor = "Dr. Andrea Fumagalli"
-        self.lab = "OpNeAR Lab"
-        self.research = [
-            "AI/ML for Optical Transport Networks",
-            "O-RAN & 5G Network Automation", 
-            "Graph Neural Networks for Fault Diagnosis",
-            "LLM-powered Network Management"
-        ]
-        self.currently_working_on = "CORA: Conversational OpenROADM Reasoning Agent"
-    
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build smarter networks together 🚀")
-
-me = LinqiXiao()
-me.say_hi()
+    role = "PhD Student @ UT Dallas"
+    advisor = "Dr. Andrea Fumagalli"
+    lab = "OpNeAR Lab"
+    research = ["AI/ML for Optical Networks", "O-RAN & 5G", "GNN", "LLM"]
+    current_project = "CORA: Conversational OpenROADM Reasoning Agent"
 ```
+
+</div>
 
 ---
 
@@ -35,16 +27,14 @@ me.say_hi()
 
 | Year | Venue | Title |
 |:----:|:-----:|:------|
-| 2025 | **JOCN** | MOVE-CU: Multi-vendor OpenROADM Enhances Virtual Environment Supporting Remote CU-UP Migration |
-| 2025 | **NFV-SDN** | EXODUS-5G: Emergency eXecution of Orchestrated Displacement of 5G CU-UP Using O-RAN RICs |
-| 2025 | **ONDM** | Optical Network Robotic Automation Platform for Multi-Vendor Optical Transport Network |
-| 2025 | **ICTON** | A Physics-Aware Simulation Platform for Phase-Only Optical Neural Networks |
-| 2025 | **CAMAD** | Joint Alarm Correlation and Root Alarm Detection in OTN with Graph-Attention |
+| 2025 | **JOCN** | MOVE-CU: Multi-vendor OpenROADM Virtual Environment for CU-UP Migration |
+| 2025 | **NFV-SDN** | EXODUS-5G: Emergency Displacement of 5G CU-UP Using O-RAN RICs |
+| 2025 | **ONDM** | Optical Network Robotic Automation Platform for Multi-Vendor OTN |
+| 2025 | **ICTON** | Physics-Aware Simulation Platform for Phase-Only Optical Neural Networks |
+| 2025 | **CAMAD** | Joint Alarm Correlation and Root Alarm Detection with Graph-Attention |
 
 <p align="center">
-  <a href="https://scholar.google.com/citations?user=tfNFHk0AAAAJ">
-    <img src="https://img.shields.io/badge/📖_Full_Publication_List-Google_Scholar-blue?style=flat-square" />
-  </a>
+  <a href="https://scholar.google.com/citations?user=tfNFHk0AAAAJ">📖 Full Publication List on Google Scholar</a>
 </p>
 
 ---
@@ -99,20 +89,12 @@ me.say_hi()
 
 ## 🚀 Open Source Projects
 
-<table>
-<tr>
-<td width="50%">
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=LynchXLQ&repo=awesome-ai-optical-communication-network&theme=tokyonight&hide_border=true)](https://github.com/LynchXLQ/awesome-ai-optical-communication-network)
-
-</td>
-<td width="50%">
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=LynchXLQ&repo=awesome-ai-oran&theme=tokyonight&hide_border=true)](https://github.com/LynchXLQ/awesome-ai-oran)
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/LynchXLQ/awesome-ai-optical-communication-network">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LynchXLQ&repo=awesome-ai-optical-communication-network&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/LynchXLQ/awesome-ai-oran">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=LynchXLQ&repo=awesome-ai-oran&theme=tokyonight&hide_border=true" />
+</a>
 
 ---
 
