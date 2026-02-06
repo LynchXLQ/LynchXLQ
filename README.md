@@ -16,7 +16,6 @@ class LinqiXiao:
     advisor = "Dr. Andrea Fumagalli"
     lab = "OpNeAR Lab"
     research = ["AI/ML for Optical Networks", "O-RAN & 5G", "GNN", "LLM"]
-    current_project = "CORA: Conversational OpenROADM Reasoning Agent"
 ```
 
 </div>
